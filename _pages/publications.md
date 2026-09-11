@@ -7,6 +7,12 @@ author_profile: true
 
 You can also find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=Xb5yz-YAAAAJ&hl=zh-CN).
 
+1. Where to Look and What to Use: Retrieve–Localize–Generate for Long-Term Conversational Memory Question Answering. Yifan Wang, Xinkui Lin, Yongxiu Xu, Shen Gao*, Ruochen Yang, Kun Huang, Yubin Wang, Jie Wu, Wei Liu, Jian Luan, Hongbo Xu, Shuo Shang. **EMNLP 2026**.
+
+1. CoSineVerifier: Agentic Verification for Computation-Oriented Scientific Questions. Ruixiang Feng, Zhenwei An, Yuntao Wen, Ran Le, Yiming Jia, Chen Yang, Zongchao Chen, Ke Shi, Lisi Chen, Shen Gao*, Shuo Shang, Yang Song, Tao Zhang. **EMNLP 2026**.
+
+1. When and What to Teach: Budget-Aware Online Adaptation for Web Agents. Jianwei Zhang, Sihan Cao, Pengcheng Zheng, Ya Wen, Pei Ke, Kuien Liu, Shen Gao, Wei Dong, Yang Yang, Chaoning Zhang. **EMNLP 2026 Findings**.
+
 1. What Affects the Stability of Tool Learning? \\ An Empirical Study on the Robustness of Tool Learning Frameworks. Chengrui Huang , Zhengliang Shi , Yuntao Wen , Xiuying Chen , Peng Han , Shen Gao and Shuo Shang. **IJCAI 2026**.
 
 1. DPEPO: Diverse Parallel Exploration Policy Optimization for LLM-based Agents. JunShuo Zhang, Chengrui Huang, Feng Guo, Zihan Li, Ke Shi, Jiguo Yu, Menghua Jiang, Shuo Shang, Shen Gao. **ACL 2026**.
