@@ -7,19 +7,21 @@ author_profile: true
 
 You can also find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=Xb5yz-YAAAAJ&hl=zh-CN).
 
+1. From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation. Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao*, Shuo Shang. **KDD 2027**.
+
 1. Where to Look and What to Use: Retrieve–Localize–Generate for Long-Term Conversational Memory Question Answering. Yifan Wang, Xinkui Lin, Yongxiu Xu, Shen Gao*, Ruochen Yang, Kun Huang, Yubin Wang, Jie Wu, Wei Liu, Jian Luan, Hongbo Xu, Shuo Shang. **EMNLP 2026**.
 
 1. CoSineVerifier: Agentic Verification for Computation-Oriented Scientific Questions. Ruixiang Feng, Zhenwei An, Yuntao Wen, Ran Le, Yiming Jia, Chen Yang, Zongchao Chen, Ke Shi, Lisi Chen, Shen Gao*, Shuo Shang, Yang Song, Tao Zhang. **EMNLP 2026**.
 
 1. When and What to Teach: Budget-Aware Online Adaptation for Web Agents. Jianwei Zhang, Sihan Cao, Pengcheng Zheng, Ya Wen, Pei Ke, Kuien Liu, Shen Gao, Wei Dong, Yang Yang, Chaoning Zhang. **EMNLP 2026 Findings**.
 
-1. What Affects the Stability of Tool Learning? \\ An Empirical Study on the Robustness of Tool Learning Frameworks. Chengrui Huang , Zhengliang Shi , Yuntao Wen , Xiuying Chen , Peng Han , Shen Gao and Shuo Shang. **IJCAI 2026**.
+1. What Affects the Stability of Tool Learning? \\ An Empirical Study on the Robustness of Tool Learning Frameworks. Chengrui Huang , Zhengliang Shi , Yuntao Wen , Xiuying Chen , Peng Han , Shen Gao* and Shuo Shang. **IJCAI 2026**.
 
 1. DPEPO: Diverse Parallel Exploration Policy Optimization for LLM-based Agents. JunShuo Zhang, Chengrui Huang, Feng Guo, Zihan Li, Ke Shi, Jiguo Yu, Menghua Jiang, Shuo Shang, Shen Gao. **ACL 2026**.
 
-1. FAVE: Flow-based Average Velocity Establishment for Sequential Recommendation. Ke Shi, Yao Zhang, Feng Guo, Jinyuan Zhang, JunShuo Zhang, Shen Gao, Shuo Shang. **SIGIR 2026**.
+1. FAVE: Flow-based Average Velocity Establishment for Sequential Recommendation. Ke Shi, Yao Zhang, Feng Guo, Jinyuan Zhang, JunShuo Zhang, Shen Gao*, Shuo Shang. **SIGIR 2026**.
 
-1. PACE: Prefix-Protected and Difficulty-Aware Compression for Efficient Reasoning. Ruixiang Feng, Yuntao Wen, Silin Zhou, Ke Shi, Yifan Wang, Ran Le, Zhenwei An, Zongchao Chen, Chen Yang, Guangyue Peng, Yiming Jia, Dongsheng Wang, Tao Zhang, Lisi Chen, Yang Song, Shen Gao, Shuo Shang. **ACL 2026** Findingds.
+1. PACE: Prefix-Protected and Difficulty-Aware Compression for Efficient Reasoning. Ruixiang Feng, Yuntao Wen, Silin Zhou, Ke Shi, Yifan Wang, Ran Le, Zhenwei An, Zongchao Chen, Chen Yang, Guangyue Peng, Yiming Jia, Dongsheng Wang, Tao Zhang, Lisi Chen, Yang Song, Shen Gao*, Shuo Shang. **ACL 2026** Findingds.
 
 1. Beyond Superficial Forgetting: Thorough Unlearning through Knowledge Density Estimation and Block Re-insertion. Feng Guo, Yuntao Wen, Shen Gao*, Junshuo Zhang, Shuo Shang. **AAAI 2026**.
 
