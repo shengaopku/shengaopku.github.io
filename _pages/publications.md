@@ -7,6 +7,10 @@ author_profile: true
 
 You can also find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=Xb5yz-YAAAAJ&hl=zh-CN).
 
+1. Mem-Sonar: Self-Organizing and Self-Navigating Memory via Alternating Reinforcement Learning. Feng Guo, Jinpeng Li, Yao Zhang, Jiawen Lan, Ruixiang Feng, Yuntao Wen, JunShuo Zhang, Xiyuan Zhang, Rui Zhang, Fei Mi, Shen Gao*, Caiyan Qin, Shuo Shang*. **ICLR 2027**.
+
+1. LBSD: Local-Branch Selective Self-Distillation. Rui Zhang, Jinpeng Li, Feng Guo, Yuxi Huang, Shen Gao*, Caiyan Qin, Fei Mi, Rui Yan, Shuo Shang*. **ICLR 2027**.
+
 1. From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation. Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao*, Shuo Shang. **KDD 2027**.
 
 1. Where to Look and What to Use: Retrieve–Localize–Generate for Long-Term Conversational Memory Question Answering. Yifan Wang, Xinkui Lin, Yongxiu Xu, Shen Gao*, Ruochen Yang, Kun Huang, Yubin Wang, Jie Wu, Wei Liu, Jian Luan, Hongbo Xu, Shuo Shang. **EMNLP 2026**.
